@@ -1,0 +1,117 @@
+{
+    "landing": {
+        "title": "कबाडी साथी",
+        "tagline": "स्मार्ट पुनर्वापर करा. खरी कमाई करा.",
+        "citizen": "मी नागरिक आहे",
+        "kabadi": "मी कबाडीवाला आहे"
+    },
+    "auth": {
+        "mobile": "मोबाईल नंबर",
+        "sendOtp": "OTP पाठवा",
+        "verifyOtp": "OTP सत्यापित करा",
+        "resend": "OTP पुन्हा पाठवा",
+        "otpPlaceholder": "6 अंकी OTP टाका",
+        "register": "नोंदणी करा",
+        "name": "पूर्ण नाव",
+        "address1": "पत्ता ओळ 1",
+        "address2": "पत्ता ओळ 2",
+        "pincode": "पिनकोड",
+        "language": "पसंतीची भाषा",
+        "area": "क्षेत्र / परिसर"
+    },
+    "nav": {
+        "dashboard": "डॅशबोर्ड",
+        "profile": "प्रोफाइल",
+        "bookings": "बुकिंग",
+        "bookPickup": "पिकअप बुक करा",
+        "findKabadi": "कबाडीवाला शोधा",
+        "logTx": "व्यवहार नोंदवा",
+        "logout": "लॉगआउट"
+    },
+    "dashboard": {
+        "totalEarnings": "एकूण कमाई",
+        "totalWaste": "एकूण कचरा विक्री",
+        "transactions": "व्यवहार",
+        "filter": "फिल्टर",
+        "daily": "दैनिक",
+        "monthly": "मासिक",
+        "yearly": "वार्षिक",
+        "material": "साहित्य",
+        "weight": "वजन",
+        "amount": "रक्कम",
+        "date": "तारीख",
+        "kabadi": "कबाडी ID"
+    },
+    "kcoins": {
+        "balance": "K-Coin शिल्लक",
+        "redeem": "K-Coins रिडीम करा",
+        "priority": "प्राधान्य सक्रिय",
+        "validUntil": "पर्यंत वैध",
+        "threshold": "दैनिक मर्यादा",
+        "unlocked": "अनलॉक झाले!",
+        "selectCommodity": "वस्तू निवडा"
+    },
+    "booking": {
+        "schedule": "पिकअप वेळापत्रक करा",
+        "pickupAddress": "पिकअप पत्ता",
+        "material": "साहित्याचा प्रकार",
+        "expectedWeight": "अपेक्षित वजन (kg)",
+        "scheduledAt": "नियोजित तारीख व वेळ",
+        "confirm": "बुकिंग निश्चित करा",
+        "status": {
+            "PENDING": "प्रलंबित",
+            "COMPLETED": "पूर्ण",
+            "CANCELLED": "रद्द"
+        }
+    },
+    "toast": {
+        "otpSent": "OTP पाठवला!",
+        "otpVerified": "OTP सत्यापित!",
+        "registered": "नोंदणी यशस्वी!",
+        "transactionLogged": "व्यवहार नोंदवला!",
+        "kcoinsEarned": "🪙 {{count}} K-Coins मिळाले!",
+        "invalidOtp": "चुकीचा OTP. पुन्हा प्रयत्न करा.",
+        "bookingCreated": "पिकअप बुक झाले!",
+        "profileUpdated": "प्रोफाइल अपडेट झाली!",
+        "languageUpdated": "भाषा अपडेट झाली!",
+        "error": "काहीतरी चुकले.",
+        "expandingSearch": "शोध क्षेत्र वाढवत आहे..."
+    },
+    "find": {
+        "searching": "जवळचे कबाडीवाले शोधत आहे...",
+        "priorityWindow": "प्राधान्य कबाडीवाले दाखवत आहे",
+        "refreshIn": "{{sec}} सेकंदात ताजे होईल",
+        "noKabadi": "तुमच्या परिसरात कोणताही कबाडीवाला नाही.",
+        "retry": "पुन्हा प्रयत्न करा",
+        "distance": "{{km}} km दूर",
+        "book": "पिकअप बुक करा"
+    },
+    "profile": {
+        "wasteId": "कचरा-पुनर्वापर ID",
+        "edit": "प्रोफाइल संपादित करा",
+        "save": "बदल जतन करा"
+    },
+    "tx": {
+        "step1": "साहित्य निवडा",
+        "step2": "तपशील भरा",
+        "step3": "निश्चित करा",
+        "weight": "वजन (kg)",
+        "pricePerKg": "प्रति kg किंमत (₹)",
+        "totalAmount": "एकूण रक्कम",
+        "citizenId": "नागरिक कचरा-पुनर्वापर ID (पर्यायी)",
+        "submit": "व्यवहार नोंदवा"
+    },
+    "admin": {
+        "overview": "आढावा",
+        "users": "वापरकर्ते",
+        "kabadis": "कबाडीवाले",
+        "transactions": "व्यवहार",
+        "config": "कॉन्फिगरेशन",
+        "login": "अ‍ॅडमिन लॉगिन",
+        "username": "वापरकर्तानाव",
+        "password": "संकेतशब्द"
+    },
+    "language": {
+        "select": "भाषा"
+    }
+}

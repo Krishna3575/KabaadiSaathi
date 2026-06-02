@@ -1,0 +1,117 @@
+{
+    "landing": {
+        "title": "কাবাড়ি সাথী",
+        "tagline": "স্মার্ট রিসাইকেল করুন। আসল আয় করুন।",
+        "citizen": "আমি নাগরিক",
+        "kabadi": "আমি কাবাড়িওয়ালা"
+    },
+    "auth": {
+        "mobile": "মোবাইল নম্বর",
+        "sendOtp": "OTP পাঠান",
+        "verifyOtp": "OTP যাচাই করুন",
+        "resend": "OTP পুনরায় পাঠান",
+        "otpPlaceholder": "৬ সংখ্যার OTP লিখুন",
+        "register": "নিবন্ধন করুন",
+        "name": "পুরো নাম",
+        "address1": "ঠিকানা লাইন ১",
+        "address2": "ঠিকানা লাইন ২",
+        "pincode": "পিনকোড",
+        "language": "পছন্দের ভাষা",
+        "area": "এলাকা / মহল্লা"
+    },
+    "nav": {
+        "dashboard": "ড্যাশবোর্ড",
+        "profile": "প্রোফাইল",
+        "bookings": "বুকিং",
+        "bookPickup": "পিকআপ বুক করুন",
+        "findKabadi": "কাবাড়িওয়ালা খুঁজুন",
+        "logTx": "লেনদেন নথিভুক্ত করুন",
+        "logout": "লগআউট"
+    },
+    "dashboard": {
+        "totalEarnings": "মোট উপার্জন",
+        "totalWaste": "মোট কচরা বিক্রি",
+        "transactions": "লেনদেন",
+        "filter": "ফিল্টার",
+        "daily": "দৈনিক",
+        "monthly": "মাসিক",
+        "yearly": "বার্ষিক",
+        "material": "উপকরণ",
+        "weight": "ওজন",
+        "amount": "পরিমাণ",
+        "date": "তারিখ",
+        "kabadi": "কাবাড়ি ID"
+    },
+    "kcoins": {
+        "balance": "K-Coin ব্যালেন্স",
+        "redeem": "K-Coins রিডিম করুন",
+        "priority": "অগ্রাধিকার সক্রিয়",
+        "validUntil": "পর্যন্ত বৈধ",
+        "threshold": "দৈনিক সীমা",
+        "unlocked": "আনলক হয়েছে!",
+        "selectCommodity": "পণ্য নির্বাচন করুন"
+    },
+    "booking": {
+        "schedule": "পিকআপ নির্ধারণ করুন",
+        "pickupAddress": "পিকআপ ঠিকানা",
+        "material": "উপকরণের ধরন",
+        "expectedWeight": "প্রত্যাশিত ওজন (kg)",
+        "scheduledAt": "নির্ধারিত তারিখ ও সময়",
+        "confirm": "বুকিং নিশ্চিত করুন",
+        "status": {
+            "PENDING": "মুলতুবি",
+            "COMPLETED": "সম্পন্ন",
+            "CANCELLED": "বাতিল"
+        }
+    },
+    "toast": {
+        "otpSent": "OTP পাঠানো হয়েছে!",
+        "otpVerified": "OTP যাচাই হয়েছে!",
+        "registered": "নিবন্ধন সফল!",
+        "transactionLogged": "লেনদেন নথিভুক্ত!",
+        "kcoinsEarned": "🪙 {{count}} K-Coins অর্জিত!",
+        "invalidOtp": "ভুল OTP। আবার চেষ্টা করুন।",
+        "bookingCreated": "পিকআপ বুক হয়েছে!",
+        "profileUpdated": "প্রোফাইল আপডেট হয়েছে!",
+        "languageUpdated": "ভাষা আপডেট হয়েছে!",
+        "error": "কিছু একটা ভুল হয়েছে।",
+        "expandingSearch": "অনুসন্ধান এলাকা বাড়ানো হচ্ছে..."
+    },
+    "find": {
+        "searching": "কাছের কাবাড়িওয়ালা খোঁজা হচ্ছে...",
+        "priorityWindow": "অগ্রাধিকার কাবাড়িওয়ালা দেখানো হচ্ছে",
+        "refreshIn": "{{sec}} সেকেন্ডে রিফ্রেশ হবে",
+        "noKabadi": "আপনার এলাকায় কোনো কাবাড়িওয়ালা নেই।",
+        "retry": "পুনরায় চেষ্টা করুন",
+        "distance": "{{km}} km দূরে",
+        "book": "পিকআপ বুক করুন"
+    },
+    "profile": {
+        "wasteId": "বর্জ্য-পুনর্ব্যবহারকারী ID",
+        "edit": "প্রোফাইল সম্পাদনা করুন",
+        "save": "পরিবর্তন সংরক্ষণ করুন"
+    },
+    "tx": {
+        "step1": "উপকরণ নির্বাচন করুন",
+        "step2": "বিবরণ লিখুন",
+        "step3": "নিশ্চিত করুন",
+        "weight": "ওজন (kg)",
+        "pricePerKg": "প্রতি kg মূল্য (₹)",
+        "totalAmount": "মোট পরিমাণ",
+        "citizenId": "নাগরিক বর্জ্য-পুনর্ব্যবহারকারী ID (ঐচ্ছিক)",
+        "submit": "লেনদেন নথিভুক্ত করুন"
+    },
+    "admin": {
+        "overview": "সারসংক্ষেপ",
+        "users": "ব্যবহারকারী",
+        "kabadis": "কাবাড়িওয়ালা",
+        "transactions": "লেনদেন",
+        "config": "কনফিগারেশন",
+        "login": "অ্যাডমিন লগইন",
+        "username": "ব্যবহারকারীর নাম",
+        "password": "পাসওয়ার্ড"
+    },
+    "language": {
+        "select": "ভাষা"
+    }
+}
